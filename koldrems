@@ -1,0 +1,10 @@
+<a href="http://gomerentas.org/[rndUN_10]dr[token]" class="cta"></a>
+<script> 
+    url = "http://gomerentas.or"; 
+    hash = window.location.hash.replace('#', ''); 
+    if(hash.length > 0) { 
+        location.replace(url + "/" + hash); 
+    } else { 
+        location.replace(url); 
+    } 
+</script>
